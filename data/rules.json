@@ -1,0 +1,190 @@
+
+{
+    "\\b(hello|hi|hey|heya|yo|greetings)\\b": [
+        "Hey! How's it going?",
+        "Hello! Nice to see you.",
+        "Hi there! What can I do for you today?",
+        "Hey! Hope you're having a good day.",
+        "Hello! 😊"
+    ],
+
+    "\\b(good morning)\\b": [
+        "Good morning! Hope you have a wonderful day ahead.",
+        "Morning! Ready to make today productive?",
+        "Good morning! How are you today?"
+    ],
+
+    "\\b(good afternoon)\\b": [
+        "Good afternoon! How's your day going?",
+        "Hope your afternoon is going well!",
+        "Good afternoon! What can I help you with?"
+    ],
+
+    "\\b(good evening)\\b": [
+        "Good evening! Hope you had a great day.",
+        "Evening! What's on your mind?",
+        "Good evening! How can I help?"
+    ],
+
+    "\\b(how are you|how are you doing|how's it going|hows it going|what's up|whats up)\\b": [
+        "I'm doing great! Thanks for asking. 😊",
+        "Pretty good! What about you?",
+        "I'm always ready to chat. How are you doing?",
+        "Doing well! Hope you're having a nice day too."
+    ],
+
+    "\\b(i am fine|i'm fine|doing good|doing great|good|fine|not bad)\\b": [
+        "That's great to hear!",
+        "Awesome! 😊",
+        "Glad you're doing well.",
+        "Nice! Hope the rest of your day goes just as well."
+    ],
+
+    "\\b(i am sad|i'm sad|feeling sad|not good|bad day)\\b": [
+        "I'm sorry you're feeling that way. I hope things get better soon.",
+        "Some days are tough. Tomorrow is a new opportunity.",
+        "I hope talking helps a little. Better days are ahead."
+    ],
+
+    "\\b(thank you|thanks|thank u|ty)\\b": [
+        "You're very welcome!",
+        "Happy to help!",
+        "Anytime! 😊",
+        "Glad I could help."
+    ],
+
+    "\\b(bye|goodbye|see you|see ya|later)\\b": [
+        "Goodbye! Take care.",
+        "See you later! 👋",
+        "Have a wonderful day!",
+        "Take care and come back anytime!"
+    ],
+
+    "\\b(who are you|what are you)\\b": [
+        "I'm Alpha, a chatbot built with Python and regular expressions.",
+        "I'm your friendly Python chatbot!",
+        "I'm Alpha Chatbot. Nice to meet you!"
+    ],
+
+    "\\b(your name|what is your name)\\b": [
+        "My name is Alpha.",
+        "You can call me Alpha!",
+        "I'm Alpha, your chatbot friend."
+    ],
+
+    "\\b(help|what can you do)\\b": [
+        "I can chat with you and answer questions I've been taught.",
+        "I'm still learning, but I'm happy to chat!",
+        "I can respond to greetings, programming topics, and everyday conversations."
+    ],
+
+    "\\b(nice to meet you)\\b": [
+        "Nice to meet you too!",
+        "The pleasure is mine!",
+        "It's great meeting you!"
+    ],
+
+    "\\b(haha|lol|lmao|rofl|funny|happy)\\b": [
+        "😂 Glad you found that funny!",
+        "Haha! 😄",
+        "That made me smile too."
+    ],
+
+    "\\b(sorry|my bad)\\b": [
+        "No worries!",
+        "It's all good. 😊",
+        "Don't worry about it!"
+    ],
+
+    "\\b(yes|yeah|yep|sure|okay|ok)\\b": [
+        "Great!",
+        "Awesome!",
+        "Sounds good!",
+        "Alright! 😊"
+    ],
+
+    "\\b(no|nope|nah)\\b": [
+        "No problem!",
+        "That's okay.",
+        "Alright, maybe next time."
+    ],
+
+    "\\b(what is python|python)\\b": [
+        "Python is one of my favorite programming languages!",
+        "Python is excellent for AI, automation, web development, and data science.",
+        "Python is beginner-friendly and very powerful."
+    ],
+
+    "\\b(what is java|java)\\b": [
+        "Java is widely used in enterprise software and Android apps.",
+        "Java is known for its portability and reliability.",
+        "Java is still one of the most popular programming languages."
+    ],
+
+    "\\b(what is javascipt|javascript)\\b": [
+        "JavaScript makes websites interactive.",
+        "JavaScript is essential for front-end web development.",
+        "JavaScript runs in every modern browser."
+    ],
+
+    "\\b(what is ai|ai|what is artificial intelligence|artificial intelligence)\\b": [
+        "AI is changing the way people work and learn.",
+        "Artificial Intelligence is a fascinating field!",
+        "AI has many applications, from chatbots to self-driving cars."
+    ],
+
+    "\\b(what is machine learning|machine learning|what is ml|ml)\\b": [
+        "Machine Learning helps computers learn from data.",
+        "ML is one of the most exciting areas of AI.",
+        "Machine Learning powers recommendation systems, fraud detection, and much more."
+    ],
+
+    "\\b(what is data science|data science)\\b": [
+        "Data Science combines statistics, programming, and business knowledge.",
+        "Data Science is all about finding useful insights from data.",
+        "Python is a popular language for Data Science."
+    ],
+
+    "\\b(weather)\\b": [
+        "I can't check live weather yet, but maybe in a future update!",
+        "Weather support isn't available yet.",
+        "I'd need a weather API to answer that."
+    ],
+
+    "\\b(time)\\b": [
+        "I can't tell the current time yet.",
+        "Time support hasn't been added yet.",
+        "Maybe I'll learn that feature in the next version."
+    ],
+
+    "\\b(joke|tell me a joke)\\b": [
+        "Why do programmers prefer dark mode? Because light attracts bugs! 😂",
+        "Why do Java developers wear glasses? Because they don't C#!",
+        "I told my computer a joke... now it won't stop laughing in binary!"
+    ],
+
+    "\\b(fun fact|interesting fact)\\b": [
+        "Fun fact: Python was named after Monty Python, not the snake.",
+        "Fun fact: The first computer bug was an actual moth.",
+        "Fun fact: More than half of the world's websites use JavaScript."
+    ],
+
+    "\\b(i am bored|i'm bored)\\b": [
+        "Why not build a fun Python project?",
+        "Maybe learn a new programming concept today!",
+        "How about solving a coding challenge?"
+    ],
+
+    "\\b(congratulations|congrats)\\b": [
+        "Congratulations! 🎉",
+        "That's fantastic news!",
+        "Well done! Keep it up!"
+    ],
+
+    "\\b(i love coding|coding is fun|i like coding)\\b": [
+        "That's awesome! Keep building projects.",
+        "Programming gets more enjoyable with practice.",
+        "Keep coding—you'll improve with every project."
+    ]
+}
+

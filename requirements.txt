@@ -1,0 +1,2 @@
+# This project currently uses only Python's standard library.
+# No external dependencies are required.

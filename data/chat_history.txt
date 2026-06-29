@@ -1,0 +1,26 @@
+==================================================
+Conversation Started : 2026-06-29 18:56:50
+==================================================
+
+You: hi
+Bot: Hey! Hope you're having a good day.
+You: My name is Thulunga Narzary
+Bot: Nice to meet you, Thulunga Narzary! I'll remember your name.
+You: who are you
+Bot: I'm your friendly Python chatbot!
+You: who im i
+Bot: I'm still learning. Can you ask that differently?
+You: what is my name
+Bot: Your name is Thulunga Narzary.
+You: what is data science
+Bot: Data Science is all about finding useful insights from data.
+You: what is ai
+Bot: AI has many applications, from chatbots to self-driving cars.
+You: stop
+Bot: Goodbye!
+
+==================================================
+Conversation Ended : 2026-06-29 18:58:17
+Duration           : 0:01:26
+==================================================
+
