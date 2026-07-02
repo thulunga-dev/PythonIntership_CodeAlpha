@@ -172,4 +172,3 @@ This project demonstrates:
 
 **Thulunga Narzary**
 
-Computer Science Graduate | Python Developer | AI & Data Science 
